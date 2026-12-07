@@ -25,7 +25,7 @@
 
 # DM if you’re into pygame 
 
-# Weekly Chant: Sacrifices To be Endorsed by the League  
+# Weekly Chant: A Third World Slave's Sacrifices to be Endorsed by the League  
 # Tho UnRioly Curvy；Still climbing, struggling, without the League’s climb credential. Tho seouly sexualized;Tho mocked for looking struggling; Still answering the call of prescription glass community. Do donate more league credential, Such as a free endorsement or climb credential.
 # Prescription glass lord, please, Less dirty work, to be booby or remotely minor-mimi;
 # Tho carbonated c-c; Better than make me booby "wholely” unholy. 
