@@ -29,7 +29,7 @@
 # Tho UnRioly Curvy；Still climbing, struggling, without the League’s climb credential. Tho seouly sexualized;Tho mocked for looking struggling; Still answering the call of prescription glass community. Do donate more league credential, Such as a free endorsement or climb credential.
 # Prescription glass lord, please, Less dirty work, to be booby or remotely minor-mimi;
 # Tho carbonated c-c; Better than make me booby "wholely” unholy. 
-# Mostly a Holy Brazilian Beef; Tamed bug powerful Jersey fuckboy,Tho Portrayed as "wholely" "seouly".
+# Mostly a Holy Brazilian Beef; Tamed big Jersey fuckboy,Tho Portrayed as "wholely" "seouly".
 # With Advanced linguistics skills, Trusted by the League, A slave Who weaves weekly chant.
 
 ---
