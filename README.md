@@ -49,7 +49,7 @@
 
 ![Downloadable](https://i.postimg.cc/bwz17N3p/IMG-9795.jpg)
 
-![Downloadable](https://i.postimg.cc/GmV0M69q/IMG-0975.jpg)
+![Downloadable](https://i.postimg.cc/YCcfb3MD/IMG-0976.jpg)
 ---
 
 ## Lawyer Techniques to Hang with RISD & RISD ID faculties - nothing but fun recordings to convert to text.
