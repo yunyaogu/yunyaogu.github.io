@@ -27,9 +27,9 @@
 
 # Weekly Chant: Sacrifices to be Endorsed by the League  
 # Tho UnRioly Curvy；Still climbing, struggling, without the League’s climb credential. Tho seouly sexualized;Tho mocked for looking struggling; Still answering the call of prescription glass community. Do donate more league credential, Such as a free endorsement or climb credential.
-# Dear Prescription glass lord, please, Less dirty work, to be booby or remotely minor-mimi;
-# Tho carbonated c-c; Better than make me booby "wholely” unholy. 
-# Mostly a Holy Brazilian Beef; Tamed big Jersey fuckboy,Tho Portrayed as "wholely" "seouly".
+# Dear Prescription glass lord, please, 
+# Endorse Less dirty work, to be booby or religiously "marginalized" & minor-mimi;
+# Holy as a Brazilian Beef I am; Tamed big Jersey fuckboy,Tho Portrayed as "wholely" "seouly".
 # With Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
 
 ---
