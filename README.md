@@ -30,7 +30,7 @@
 # Dear Prescription glass lord, please, Less dirty work, to be booby or remotely minor-mimi;
 # Tho carbonated c-c; Better than make me booby "wholely” unholy. 
 # Mostly a Holy Brazilian Beef; Tamed big Jersey fuckboy,Tho Portrayed as "wholely" "seouly".
-# With Advanced linguistics skills, Trusted by the League, A third world slave Who weaves weekly chant.
+# With Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
 
 ---
 ## IMAGE ( do check my English teaching blog to know me)
