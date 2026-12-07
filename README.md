@@ -36,7 +36,6 @@
 
 ---
 ## IMAGE ( do check my English teaching blog to know me)
-![Downloadable](https://i.postimg.cc/GmV0M69q/IMG-0975.jpg)
 
 ![Downloadable](https://i.postimg.cc/SNqKcPst/IMG-5672.png)
 
@@ -49,6 +48,8 @@
 ![Downloadable](https://i.postimg.cc/FsGZzkhw/IMG-6295.png)
 
 ![Downloadable](https://i.postimg.cc/bwz17N3p/IMG-9795.jpg)
+
+![Downloadable](https://i.postimg.cc/GmV0M69q/IMG-0975.jpg)
 ---
 
 ## Lawyer Techniques to Hang with RISD & RISD ID faculties - nothing but fun recordings to convert to text.
