@@ -31,8 +31,14 @@
 # Dear Prescription glass lord, please, 
 # For the sake of carbon copy and prescription glass,
 # Less dirty work, that is religiously "marginalized" & minor-mimi;
-# Holy as a Brazilian Beef I am; Tamed fxxkboy,Tho Portrayed as unholy seouly.
-# With Alphaly Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
+# Holy as a Brazilian Beef I am; 
+# Tamed fxxkboy,Tho Portrayed as unholy seouly.
+# With Alphaly Advanced linguistics skills, 
+# Trusted by the League, Weaves weekly chant 
+# Sadly excluded from corporate sponsored expensive nng certificate training priviledges,
+# Do donate them to me if you no longer struggle,
+# Still proud, 
+# With Endorsement by Carbon Copy suckable Brain.
 
 ---
 ## IMAGE ( do check my English teaching blog to know me)
