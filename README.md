@@ -36,7 +36,7 @@
 
 ---
 ## IMAGE ( do check my English teaching blog to know me)
-![Downloadable](https://i.postimg.cc/zBn1HpzP/IMG-0977.jpg)
+![Downloadable](https://i.postimg.cc/GmV0M69q/IMG-0975.jpg)
 
 ![Downloadable](https://i.postimg.cc/SNqKcPst/IMG-5672.png)
 
