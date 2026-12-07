@@ -29,7 +29,8 @@
 [![Sacrifices](https://i.postimg.cc/YCcfb3MD/IMG-0976.jpg)](https://postimg.cc/F7ZLK0f0)
 # Tho UnRioly Curvy；Still climbing, struggling, without the League’s climb credential. Tho seouly sexualized;Tho mocked for looking struggling; Still answering the call of prescription glass community. Do donate more league credential, Such as a free endorsement or climb credential.
 # Dear Prescription glass lord, please, 
-# Less dirty work, to be religiously "marginalized" & minor-mimi;
+# For the sake of carbon copy and prescription glass,
+# Less dirty work, that is religiously "marginalized" & minor-mimi;
 # Holy as a Brazilian Beef I am; Tamed fxxkboy,Tho Portrayed as unholy seouly.
 # With Alphaly Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
 
