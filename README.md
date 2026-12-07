@@ -6,6 +6,7 @@
 ## Selfless Identity Believer
 ## Brazilian Barbecue cuisine Learner
 ## Turning Corporate Pride N Prejudice into Nurishment 
+## Defending Autonomy against Emperical Ideology
 ## #DesignToDecolonize
 ## #LessEmpericalDesign
 
