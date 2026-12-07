@@ -32,7 +32,7 @@
 # Endorse Less dirty work, to be booby or religiously "marginalized" & minor-mimi;
 # Holy as a Brazilian Beef I am; Tamed fxxkboy,Tho Portrayed as "wholely" "seouly".
 # With Alphaly Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
-# Suck My Wand. Don't Have to Call Me Mom.
+![Downloadable](https://i.postimg.cc/YCcfb3MD/IMG-0976.jpg)
 
 ---
 ## IMAGE ( do check my English teaching blog to know me)
