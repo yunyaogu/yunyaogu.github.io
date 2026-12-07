@@ -31,10 +31,13 @@
 # Dear Prescription glass lord, please, 
 # Endorse Less dirty work, to be booby or religiously "marginalized" & minor-mimi;
 # Holy as a Brazilian Beef I am; Tamed big Jersey fuckboy,Tho Portrayed as "wholely" "seouly".
-# With Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
+# With Alphaly Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
+# Suck My Wand. Don't Have to Call Me Mom.
 
 ---
 ## IMAGE ( do check my English teaching blog to know me)
+![Downloadable](https://i.postimg.cc/xTGcVyL5/IMG-0977.jpg)
+
 ![Downloadable](https://i.postimg.cc/SNqKcPst/IMG-5672.png)
 
 ![Downloadable](https://i.postimg.cc/NG4RZkkm/IMG-0649.jpg)
