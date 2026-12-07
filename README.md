@@ -26,6 +26,7 @@
 # DM if you’re into pygame 
 
 # Weekly Chant: Sacrifices to be Endorsed by the League  
+[![Sacrifices](https://i.postimg.cc/YCcfb3MD/IMG-0976.jpg)](https://postimg.cc/F7ZLK0f0)
 # Tho UnRioly Curvy；Still climbing, struggling, without the League’s climb credential. Tho seouly sexualized;Tho mocked for looking struggling; Still answering the call of prescription glass community. Do donate more league credential, Such as a free endorsement or climb credential.
 # Dear Prescription glass lord, please, 
 # Less dirty work, to be religiously "marginalized" & minor-mimi;
