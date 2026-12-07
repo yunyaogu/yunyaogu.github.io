@@ -30,7 +30,7 @@
 # Tho UnRioly Curvy；Still climbing, struggling, without the League’s climb credential. Tho seouly sexualized;Tho mocked for looking struggling; Still answering the call of prescription glass community. Do donate more league credential, Such as a free endorsement or climb credential.
 # Dear Prescription glass lord, please, 
 # Endorse Less dirty work, to be booby or religiously "marginalized" & minor-mimi;
-# Holy as a Brazilian Beef I am; Tamed big Jersey fuckboy,Tho Portrayed as "wholely" "seouly".
+# Holy as a Brazilian Beef I am; Tamed fxxkboy,Tho Portrayed as "wholely" "seouly".
 # With Alphaly Advanced linguistics skills, Trusted by the League, Weaves weekly chant.
 # Suck My Wand. Don't Have to Call Me Mom.
 
@@ -49,7 +49,6 @@
 
 ![Downloadable](https://i.postimg.cc/bwz17N3p/IMG-9795.jpg)
 
-![Downloadable](https://i.postimg.cc/YCcfb3MD/IMG-0976.jpg)
 ---
 
 ## Lawyer Techniques to Hang with RISD & RISD ID faculties - nothing but fun recordings to convert to text.
