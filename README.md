@@ -6,10 +6,6 @@
 ## Selfless Identity Believer
 ## Brazilian Barbecue cuisine Learner
 ## Turning Corporate Pride N Prejudice into Nurishment 
-## #DesignToDecolonize
-## #LessEmpericalDesign
-
-## 您胆大您下海您getHPV全家福
 
 ---
 
@@ -29,7 +25,7 @@
 # For the sake of carbon copy and prescription glass,
 # Less dirty work, that is religiously "marginalized" & minor-mimi;
 # Holy as a Brazilian Beef I am; 
-# Tamed fxxkboy,Tho Portrayed as unholy seouly.
+# Portrayed as unholy seouly.
 # With Alphaly Advanced linguistics skills, 
 # Trusted by the League, Weaves weekly chant 
 # Sadly excluded from corporate sponsored expensive nng certificate training priviledges,
