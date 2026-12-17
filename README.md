@@ -11,8 +11,6 @@
 ## #LessEmpericalDesign
 
 ## 您胆大您下海您getHPV全家福
-## I eat food, do dirty work and tame fxxkboy
-## You probably just shxt
 
 ---
 
@@ -22,8 +20,6 @@
 # MEET my alter ego Yuvani who ascends from moles and hustles on XHS 
 # VISIT my English teaching blog profile!>> https://xhslink.com/m/4aYVKvixQQq
 
-
-# ReddeningNeckThanJudging
 
 # DM if you’re into pygame 
 
