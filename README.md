@@ -6,7 +6,6 @@
 ## Firm Believer of Hindu culture heritage, Brazilian Portuguese Learner, Proactive Judaism Converter
 ## Selfless Identity Believer
 ## Brazilian Barbecue cuisine Learner
-## Turning Corporate Pride N Prejudice into Nurishment 
 
 ---
 
@@ -46,8 +45,6 @@
 ![Downloadable](https://i.postimg.cc/t4MmGLnd/IMG-5666.jpg)
 
 ![Downloadable](https://i.postimg.cc/FsGZzkhw/IMG-6295.png)
-
-![Downloadable](https://i.postimg.cc/Jh7Kz250/IMG-1452.png)
 
 ---
 
