@@ -3,7 +3,6 @@
 ## Will initiate legal actions against RISD at any time for long term professional reputation sabotages and unlawful search engine linkage associations
 ## @RISD DO REFUND MY TUITION
 ## I DO NOT ACKNOWLEDGE ANY UNVERIFIED GOOGLE SEARCH LINKS REGARIND MY FULL NAME
-## COMBATING DEFAMATION AND RETALIATION
 ## Owning corporate failure and On the Outlook for Donation
 ### #NoAffiliationWithDesignEducationalProgram ###PermanentlyDeletedRISDContactToDisassociate #OwnThatI'mAFailedDesignerWithTwo4/5KPI
 ## Firm Believer of Hindu culture heritage, Brazilian Portuguese Learner, Proactive Judaism Converter
