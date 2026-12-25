@@ -1,6 +1,7 @@
 # About
 ## Business Owner, Legal Practitioner, Linguistics and Language Teacher, Enthusiast 
 ## Will initiate legal actions against RISD at any time for long term professional reputation sabotages and unlawful search engine linkage associations
+## I WRITE CHANTS LIKE REPRODUCING SONS.
 ## @RISD DO REFUND MY TUITION
 ## I DO NOT ACKNOWLEDGE ANY UNVERIFIED GOOGLE SEARCH LINKS REGARIND MY FULL NAME
 ## Owning corporate failure and On the Outlook for Donation
